@@ -2,7 +2,7 @@
 	dev git  
 
 dev:  
-	npm run dev  
+	pnpm run dev  
 
 git:  
 	@bash ./scripts/git-commit.sh 
