@@ -1,0 +1,235 @@
+.
+├── astro.config.ts
+├── CHANGELOG.md
+├── cloudflarebug2.html
+├── cloudflarebug.html
+├── docker-compose.yml
+├── Dockerfile
+├── docs
+│   ├── AGENTS.md
+│   ├── BOILERPLATE_GUIDE.md
+│   ├── CONTEXT.md
+│   ├── DEPLOYMENT.md
+│   ├── DOCUMENTATION_MAP.md
+│   ├── GETTING_STARTED.md
+│   ├── OPTIMIZATIONS.md
+│   ├── QUICK_REFERENCE.md
+│   ├── REUSABLE_COMPONENTS.md
+│   └── WEBSITE_EXAMPLES.md
+├── eslint.config.js
+├── LICENSE.md
+├── Makefile
+├── netlify.toml
+├── nginx
+│   └── nginx.conf
+├── node_modules
+│   ├── astro -> .pnpm/astro@5.18.2_@types+node@26.6.11_jiti@1.21.7_lightningcss@1.29.3_rollup@4.68.9_supports_42af859b2f25e67dee5d82fef3e25342/node_modules/astro
+│   ├── astro-compress -> .pnpm/astro-compress@2.3.8_@types+node@26.6.11_jiti@1.21.7_rollup@4.68.9_supports-color@10.2.2_typescript@5.9.3_yaml@2.9.1/node_modules/astro-compress
+│   ├── astro-embed -> .pnpm/astro-embed@0.9.2_astro@5.18.2_@types+node@26.6.11_jiti@1.21.7_lightningcss@1.29.3_roll_4465dc0849401ff2c27c03f291c206ca/node_modules/astro-embed
+│   ├── astro-eslint-parser -> .pnpm/astro-eslint-parser@1.4.0_supports-color@10.2.2/node_modules/astro-eslint-parser
+│   ├── astro-icon -> .pnpm/astro-icon@1.2.0/node_modules/astro-icon
+│   ├── @astrojs
+│   │   ├── check -> ../.pnpm/@astrojs+check@0.9.12_prettier-plugin-astro@0.14.1_prettier@3.10.1_typescript@5.9.3/node_modules/@astrojs/check
+│   │   ├── cloudflare -> ../.pnpm/@astrojs+cloudflare@12.6.13_@types+node@26.6.11_astro@5.18.2_@types+node@26.6.11_jiti@1_757796a3689e2f347712132ed0fffb01/node_modules/@astrojs/cloudflare
+│   │   ├── mdx -> ../.pnpm/@astrojs+mdx@4.3.14_astro@5.18.2_@types+node@26.6.11_jiti@1.21.7_lightningcss@1.29.3_ro_76fd49ed9be1218b102005ff7a601446/node_modules/@astrojs/mdx
+│   │   ├── partytown -> ../.pnpm/@astrojs+partytown@2.1.9/node_modules/@astrojs/partytown
+│   │   ├── rss -> ../.pnpm/@astrojs+rss@4.0.19/node_modules/@astrojs/rss
+│   │   ├── sitemap -> ../.pnpm/@astrojs+sitemap@3.7.6/node_modules/@astrojs/sitemap
+│   │   └── tailwind -> ../.pnpm/@astrojs+tailwind@5.1.5_astro@5.18.2_@types+node@26.6.11_jiti@1.21.7_lightningcss@1.29._f4cfce6b4ea5519d63ca59d79744197b/node_modules/@astrojs/tailwind
+│   ├── @astrolib
+│   │   ├── analytics -> ../.pnpm/@astrolib+analytics@0.6.1_astro@5.18.2_@types+node@26.6.11_jiti@1.21.7_lightningcss@1.2_f661190fc549b0756f0222767db1dec1/node_modules/@astrolib/analytics
+│   │   └── seo -> ../.pnpm/@astrolib+seo@1.0.0-beta.8_astro@5.18.2_@types+node@26.6.11_jiti@1.21.7_lightningcss@1._0f0f4bf738d9eceea665dcb531cf16d8/node_modules/@astrolib/seo
+│   ├── @eslint
+│   │   └── js -> ../.pnpm/@eslint+js@9.39.5/node_modules/@eslint/js
+│   ├── eslint -> .pnpm/eslint@9.39.5_jiti@1.21.7_supports-color@10.2.2/node_modules/eslint
+│   ├── eslint-plugin-astro -> .pnpm/eslint-plugin-astro@1.7.0_eslint@9.39.5_jiti@1.21.7_supports-color@10.2.2__supports-color@10.2.2/node_modules/eslint-plugin-astro
+│   ├── @fontsource-variable
+│   │   └── inter -> ../.pnpm/@fontsource-variable+inter@5.3.0/node_modules/@fontsource-variable/inter
+│   ├── globals -> .pnpm/globals@16.5.0/node_modules/globals
+│   ├── @iconify-json
+│   │   ├── flat-color-icons -> ../.pnpm/@iconify-json+flat-color-icons@1.2.3/node_modules/@iconify-json/flat-color-icons
+│   │   └── tabler -> ../.pnpm/@iconify-json+tabler@1.2.47/node_modules/@iconify-json/tabler
+│   ├── js-yaml -> .pnpm/js-yaml@4.3.2/node_modules/js-yaml
+│   ├── lenis -> .pnpm/lenis@1.3.29/node_modules/lenis
+│   ├── limax -> .pnpm/limax@4.1.0/node_modules/limax
+│   ├── lodash.merge -> .pnpm/lodash.merge@4.6.2/node_modules/lodash.merge
+│   ├── mdast-util-to-string -> .pnpm/mdast-util-to-string@4.0.0/node_modules/mdast-util-to-string
+│   ├── prettier -> .pnpm/prettier@3.10.1/node_modules/prettier
+│   ├── prettier-plugin-astro -> .pnpm/prettier-plugin-astro@0.14.1/node_modules/prettier-plugin-astro
+│   ├── reading-time -> .pnpm/reading-time@1.5.0/node_modules/reading-time
+│   ├── sharp -> .pnpm/sharp@0.34.3/node_modules/sharp
+│   ├── @tailwindcss
+│   │   └── typography -> ../.pnpm/@tailwindcss+typography@0.5.20_tailwindcss@3.4.19_yaml@2.9.1_/node_modules/@tailwindcss/typography
+│   ├── tailwindcss -> .pnpm/tailwindcss@3.4.19_yaml@2.9.1/node_modules/tailwindcss
+│   ├── tailwind-merge -> .pnpm/tailwind-merge@2.6.2/node_modules/tailwind-merge
+│   ├── @types
+│   │   ├── js-yaml -> ../.pnpm/@types+js-yaml@4.0.9/node_modules/@types/js-yaml
+│   │   ├── lodash.merge -> ../.pnpm/@types+lodash.merge@4.6.9/node_modules/@types/lodash.merge
+│   │   └── mdx -> ../.pnpm/@types+mdx@2.0.14/node_modules/@types/mdx
+│   ├── typescript -> .pnpm/typescript@5.9.3/node_modules/typescript
+│   ├── @typescript-eslint
+│   │   ├── eslint-plugin -> ../.pnpm/@typescript-eslint+eslint-plugin@8.74.0_@typescript-eslint+parser@8.74.0_eslint@9.39.5__67c920b084a12d389f06f43b0d930f3d/node_modules/@typescript-eslint/eslint-plugin
+│   │   └── parser -> ../.pnpm/@typescript-eslint+parser@8.74.0_eslint@9.39.5_jiti@1.21.7_supports-color@10.2.2__supports-color@10.2.2_typescript@5.9.3/node_modules/@typescript-eslint/parser
+│   ├── typescript-eslint -> .pnpm/typescript-eslint@8.74.0_eslint@9.39.5_jiti@1.21.7_supports-color@10.2.2__supports-color@10.2.2_typescript@5.9.3/node_modules/typescript-eslint
+│   ├── unist-util-visit -> .pnpm/unist-util-visit@5.2.0/node_modules/unist-util-visit
+│   └── unpic -> .pnpm/unpic@4.2.2/node_modules/unpic
+├── package.json
+├── pnpm-lock.yaml
+├── pnpm-workspace.yaml
+├── public
+│   ├── decapcms
+│   │   ├── config.yml
+│   │   └── index.html
+│   ├── _headers
+│   ├── _redirects
+│   └── robots.txt
+├── README.md
+├── sandbox.config.json
+├── scripts
+│   └── git-commit.sh
+├── src
+│   ├── assets
+│   │   ├── favicons
+│   │   │   ├── apple-touch-icon.png
+│   │   │   ├── favicon.ico
+│   │   │   └── favicon.svg
+│   │   ├── images
+│   │   │   ├── app-store.png
+│   │   │   ├── default.png
+│   │   │   ├── google-play.png
+│   │   │   └── hero-image.png
+│   │   └── styles
+│   │       └── tailwind.css
+│   ├── components
+│   │   ├── blog
+│   │   │   ├── Grid.astro
+│   │   │   ├── GridItem.astro
+│   │   │   ├── Headline.astro
+│   │   │   ├── List.astro
+│   │   │   ├── ListItem.astro
+│   │   │   ├── Pagination.astro
+│   │   │   ├── RelatedPosts.astro
+│   │   │   ├── SinglePost.astro
+│   │   │   ├── Tags.astro
+│   │   │   └── ToBlogLink.astro
+│   │   ├── common
+│   │   │   ├── Analytics.astro
+│   │   │   ├── ApplyColorMode.astro
+│   │   │   ├── BasicScripts.astro
+│   │   │   ├── CommonMeta.astro
+│   │   │   ├── Image.astro
+│   │   │   ├── LenisScroll.astro
+│   │   │   ├── Metadata.astro
+│   │   │   ├── SiteVerification.astro
+│   │   │   ├── SocialShare.astro
+│   │   │   ├── SplitbeeAnalytics.astro
+│   │   │   ├── ToggleMenu.astro
+│   │   │   └── ToggleTheme.astro
+│   │   ├── CustomStyles.astro
+│   │   ├── Favicons.astro
+│   │   ├── Logo.astro
+│   │   ├── ui
+│   │   │   ├── Background.astro
+│   │   │   ├── Button.astro
+│   │   │   ├── DListItem.astro
+│   │   │   ├── Form.astro
+│   │   │   ├── Headline.astro
+│   │   │   ├── ItemGrid2.astro
+│   │   │   ├── ItemGrid.astro
+│   │   │   ├── Timeline.astro
+│   │   │   └── WidgetWrapper.astro
+│   │   └── widgets
+│   │       ├── Announcement.astro
+│   │       ├── BlogHighlightedPosts.astro
+│   │       ├── BlogLatestPosts.astro
+│   │       ├── Brands.astro
+│   │       ├── CallToAction.astro
+│   │       ├── Contact.astro
+│   │       ├── Content.astro
+│   │       ├── FAQs.astro
+│   │       ├── Features2.astro
+│   │       ├── Features3.astro
+│   │       ├── Features.astro
+│   │       ├── Footer.astro
+│   │       ├── Header.astro
+│   │       ├── Hero2.astro
+│   │       ├── Hero.astro
+│   │       ├── HeroText.astro
+│   │       ├── Note.astro
+│   │       ├── Pricing.astro
+│   │       ├── Stats.astro
+│   │       ├── Steps2.astro
+│   │       ├── Steps.astro
+│   │       └── Testimonials.astro
+│   ├── config.yaml
+│   ├── constants.ts
+│   ├── content
+│   │   └── config.ts
+│   ├── data
+│   │   └── post
+│   │       ├── astrowind-template-in-depth.mdx
+│   │       ├── get-started-website-with-astro-tailwind-css.md
+│   │       ├── how-to-customize-astrowind-to-your-brand.md
+│   │       ├── landing.md
+│   │       ├── markdown-elements-demo-post.mdx
+│   │       └── useful-resources-to-create-websites.md
+│   ├── env.d.ts
+│   ├── layouts
+│   │   ├── LandingLayout.astro
+│   │   ├── Layout.astro
+│   │   ├── MarkdownLayout.astro
+│   │   └── PageLayout.astro
+│   ├── navigation.ts
+│   ├── pages
+│   │   ├── 404.astro
+│   │   ├── about.astro
+│   │   ├── [...blog]
+│   │   │   ├── [category]
+│   │   │   │   └── [...page].astro
+│   │   │   ├── index.astro
+│   │   │   ├── [...page].astro
+│   │   │   └── [tag]
+│   │   │       └── [...page].astro
+│   │   ├── contact.astro
+│   │   ├── homes
+│   │   │   ├── mobile-app.astro
+│   │   │   ├── personal.astro
+│   │   │   ├── saas.astro
+│   │   │   └── startup.astro
+│   │   ├── index.astro
+│   │   ├── landing
+│   │   │   ├── click-through.astro
+│   │   │   ├── lead-generation.astro
+│   │   │   ├── pre-launch.astro
+│   │   │   ├── product.astro
+│   │   │   ├── sales.astro
+│   │   │   └── subscription.astro
+│   │   ├── pricing.astro
+│   │   ├── privacy.md
+│   │   ├── rss.xml.ts
+│   │   ├── services.astro
+│   │   └── terms.md
+│   ├── types.d.ts
+│   └── utils
+│       ├── blog.ts
+│       ├── directories.ts
+│       ├── frontmatter.ts
+│       ├── images-optimization.ts
+│       ├── images.ts
+│       ├── permalinks.ts
+│       └── utils.ts
+├── tailwind.config.js
+├── text.txt
+├── tsconfig.json
+├── vendor
+│   ├── integration
+│   │   ├── index.ts
+│   │   ├── types.d.ts
+│   │   └── utils
+│   │       ├── configBuilder.ts
+│   │       └── loadConfig.ts
+│   └── README.md
+├── vscode.tailwind.json
+└── wrangler.toml
+
+81 directories, 152 files
