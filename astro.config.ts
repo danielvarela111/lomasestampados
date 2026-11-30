@@ -76,7 +76,7 @@ export default defineConfig({
   image: {
     domains: ['cdn.pixabay.com', 'plus.unsplash.com', 'images.unsplash.com'],
     service: {
-      entrypoint: 'astro/assets/services/sharp',
+      entrypoint: 'astro/assets/services/squoosh',
     },
   },
 
