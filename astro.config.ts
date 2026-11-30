@@ -13,7 +13,6 @@ import type { AstroIntegration } from 'astro';
 
 import astrowind from './vendor/integration';
 import cloudflare from '@astrojs/cloudflare';
-
 import { readingTimeRemarkPlugin, responsiveTablesRehypePlugin, lazyImagesRehypePlugin } from './src/utils/frontmatter';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -74,11 +73,11 @@ export default defineConfig({
   ],
 
   image: {
-    domains: ['cdn.pixabay.com', 'plus.unsplash.com', 'images.unsplash.com'],
     service: {
-      entrypoint: 'astro/assets/services/squoosh',
+      entrypoint: 'astro/assets/services/noop',
     },
   },
+
 
   markdown: {
     remarkPlugins: [readingTimeRemarkPlugin],
