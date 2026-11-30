@@ -5,6 +5,3 @@ pages_build_output_dir = "dist"
 [[kv_namespaces]]
 binding = "SESSION"
 id = 0a4620e1f8214b568fb44dca3628c0ba
-
-[assets]
-directory = "./dist"
