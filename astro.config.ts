@@ -53,7 +53,7 @@ export default defineConfig({
     ),
 
     compress({
-      CSS: true,
+      CSS: false,
       HTML: {
         'html-minifier-terser': {
           removeAttributeQuotes: false,
@@ -71,6 +71,7 @@ export default defineConfig({
   ],
 
   image: {
+    domains: ['plus.unsplash.com', 'images.unsplash.com', 'cdn.pixabay.com', 'placehold.co'],
     service: {
       entrypoint: 'astro/assets/services/noop',
     },
