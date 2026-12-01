@@ -176,10 +176,13 @@ const {
   /* =========================
      White Expanding Container
      ========================= */
+/* =========================
+     White Expanding Container
+     ========================= */
   .nav-shell {
-    --side-duration: 320ms;
-    --drop-duration: 360ms;
-    --step-delay: 0ms; /* Mobile/tablet don't need to wait for width expansion */
+    --side-duration: 340ms;
+    --drop-duration: 380ms;
+    --step-delay: 0ms;
 
     position: relative;
     display: flex;
@@ -190,31 +193,20 @@ const {
     overflow: hidden;
     box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
 
-    /* Mobile / Tablet default: nearly full width */
     width: calc(100% - 1.5rem);
     height: var(--bar-height);
     border-radius: 28px;
 
     will-change: width, height, border-radius;
 
-    /* CLOSE ANIMATION:
-       1. Collapse height first (0ms delay)
-       2. Shrink width & restore border-radius second (after height finishes) */
+    /* CLOSE: 1) Collapse height first, 2) Shrink width & radius after */
     transition:
       height var(--drop-duration) var(--ease-luxury) 0ms,
       width var(--side-duration) var(--ease-luxury) var(--drop-duration),
       border-radius var(--side-duration) var(--ease-luxury) var(--drop-duration),
       box-shadow var(--drop-duration) var(--ease-luxury) 0ms;
   }
-   .nav-shell[data-open='true'] .nav-panel {
-    opacity: 1;
-    transform: translateY(0);
-    visibility: visible;
-    transition:
-      opacity 300ms var(--ease-luxury) calc(var(--step-delay) + 120ms),
-      transform 340ms var(--ease-luxury) calc(var(--step-delay) + 100ms),
-      visibility 0s linear 0s;
-  }
+
   /* Tablet */
   @media (min-width: 768px) {
     .nav-shell {
@@ -222,22 +214,27 @@ const {
     }
   }
 
-  /* Desktop (lg+): ~1/3 viewport width when closed */
+  /* Desktop (lg+): waits for horizontal expansion before dropping down */
   @media (min-width: 1024px) {
     .nav-shell {
+      --step-delay: var(--side-duration);
       width: 33.333%;
       min-width: 340px;
     }
   }
 
-  /* Open State (All viewports) */
+  /* OPEN: 1) Expand width & radius first, 2) Expand height after --step-delay */
   .nav-shell[data-open='true'] {
     width: calc(100% - 1.5rem);
-    height: 75dvh;
-    min-height: 420px;
-    max-height: calc(100dvh - 2rem);
+    height: min(calc(100dvh - 2rem), max(420px, 75dvh));
     border-radius: 16px;
     box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+
+    transition:
+      width var(--side-duration) var(--ease-luxury) 0ms,
+      border-radius var(--side-duration) var(--ease-luxury) 0ms,
+      height var(--drop-duration) var(--ease-luxury) var(--step-delay),
+      box-shadow var(--drop-duration) var(--ease-luxury) var(--step-delay);
   }
 
   @media (min-width: 768px) {
@@ -406,7 +403,7 @@ const {
     text-align: center;
   }
 
-  /* =========================
+/* =========================
      Expanded Dropdown Panel
      ========================= */
   .nav-panel {
@@ -416,9 +413,9 @@ const {
     transform: translateY(10px);
     visibility: hidden;
     transition:
-      opacity 260ms var(--ease-luxury),
-      transform 320ms var(--ease-luxury),
-      visibility 0s linear var(--duration);
+      opacity 180ms var(--ease-luxury) 0ms,
+      transform 220ms var(--ease-luxury) 0ms,
+      visibility 0s linear var(--drop-duration);
   }
 
   .nav-shell[data-open='true'] .nav-panel {
@@ -426,8 +423,8 @@ const {
     transform: translateY(0);
     visibility: visible;
     transition:
-      opacity 340ms var(--ease-luxury) 120ms,
-      transform 380ms var(--ease-luxury) 100ms,
+      opacity 300ms var(--ease-luxury) calc(var(--step-delay) + 120ms),
+      transform 340ms var(--ease-luxury) calc(var(--step-delay) + 100ms),
       visibility 0s linear 0s;
   }
 
@@ -472,17 +469,19 @@ const {
   }
 
   .nav-item {
-    opacity: 0;
-    transform: translateY(12px);
-    transition:
-      opacity 280ms var(--ease-luxury),
-      transform 340ms var(--ease-luxury);
-  }
+      opacity: 0;
+      transform: translateY(12px);
+      transition:
+        opacity 160ms var(--ease-luxury) 0ms,
+        transform 180ms var(--ease-luxury) 0ms;
+    }
 
   .nav-shell[data-open='true'] .nav-item {
     opacity: 1;
     transform: translateY(0);
-    transition-delay: calc(140ms + var(--stagger, 0ms));
+    transition:
+      opacity 280ms var(--ease-luxury) calc(var(--step-delay) + 140ms + var(--stagger, 0ms)),
+      transform 340ms var(--ease-luxury) calc(var(--step-delay) + 140ms + var(--stagger, 0ms));
   }
 
   .nav-link {
