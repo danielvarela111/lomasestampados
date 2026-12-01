@@ -1,0 +1,1655 @@
+@font-face {
+  font-family: 'Bebas Neue';
+  src: url("../fonts/Bebas_Neue/BebasNeue-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Condensed';
+  src: url("../fonts/Druk_Collection/Druk Condensed Family/DrukCond-Super-Trial.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Condensed';
+  src: url("../fonts/Druk_Collection/Druk Condensed Family/DrukCond-SuperItalic-Trial.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk XCond';
+  src: url("../fonts/Druk_Collection/Druk Condensed Family/DrukXCond-Super-Trial.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk XCond';
+  src: url("../fonts/Druk_Collection/Druk Condensed Family/DrukXCond-SuperItalic-Trial.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk XXCond';
+  src: url("../fonts/Druk_Collection/Druk Condensed Family/DrukXXCond-Super-Trial.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk XXCond';
+  src: url("../fonts/Druk_Collection/Druk Condensed Family/DrukXXCond-SuperItalic-Trial.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk';
+  src: url("../fonts/Druk_Collection/Druk Family/Druk-Bold-Trial.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk';
+  src: url("../fonts/Druk_Collection/Druk Family/Druk-BoldItalic-Trial.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk';
+  src: url("../fonts/Druk_Collection/Druk Family/Druk-Heavy-Trial.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk';
+  src: url("../fonts/Druk_Collection/Druk Family/Druk-HeavyItalic-Trial.otf") format("opentype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk';
+  src: url("../fonts/Druk_Collection/Druk Family/Druk-Medium-Trial.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk';
+  src: url("../fonts/Druk_Collection/Druk Family/Druk-MediumItalic-Trial.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk';
+  src: url("../fonts/Druk_Collection/Druk Family/Druk-Super-Trial.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk';
+  src: url("../fonts/Druk_Collection/Druk Family/Druk-SuperItalic-Trial.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Text';
+  src: url("../fonts/Druk_Collection/Druk Text Family/DrukText-Bold-Trial.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Text';
+  src: url("../fonts/Druk_Collection/Druk Text Family/DrukText-BoldItalic-Trial.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Text';
+  src: url("../fonts/Druk_Collection/Druk Text Family/DrukText-Heavy-Trial.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Text';
+  src: url("../fonts/Druk_Collection/Druk Text Family/DrukText-HeavyItalic-Trial.otf") format("opentype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Text';
+  src: url("../fonts/Druk_Collection/Druk Text Family/DrukText-Medium-Trial.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Text';
+  src: url("../fonts/Druk_Collection/Druk Text Family/DrukText-MediumItalic-Trial.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Text';
+  src: url("../fonts/Druk_Collection/Druk Text Family/DrukText-Super-Trial.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Text';
+  src: url("../fonts/Druk_Collection/Druk Text Family/DrukText-SuperItalic-Trial.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Text Wide';
+  src: url("../fonts/Druk_Collection/Druk Text Wide Family/DrukTextWide-Bold-Trial.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Text Wide';
+  src: url("../fonts/Druk_Collection/Druk Text Wide Family/DrukTextWide-BoldItalic-Trial.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Text Wide';
+  src: url("../fonts/Druk_Collection/Druk Text Wide Family/DrukTextWide-Heavy-Trial.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Text Wide';
+  src: url("../fonts/Druk_Collection/Druk Text Wide Family/DrukTextWide-HeavyItalic-Trial.otf") format("opentype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Text Wide';
+  src: url("../fonts/Druk_Collection/Druk Text Wide Family/DrukTextWide-Medium-Trial.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Text Wide';
+  src: url("../fonts/Druk_Collection/Druk Text Wide Family/DrukTextWide-MediumItalic-Trial.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Text Wide';
+  src: url("../fonts/Druk_Collection/Druk Text Wide Family/DrukTextWide-Super-Trial.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Text Wide';
+  src: url("../fonts/Druk_Collection/Druk Text Wide Family/DrukTextWide-SuperItalic-Trial.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Wide';
+  src: url("../fonts/Druk_Collection/Druk Wide Family/DrukWide-Bold-Trial.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Wide';
+  src: url("../fonts/Druk_Collection/Druk Wide Family/DrukWide-BoldItalic-Trial.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Wide';
+  src: url("../fonts/Druk_Collection/Druk Wide Family/DrukWide-Heavy-Trial.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Wide';
+  src: url("../fonts/Druk_Collection/Druk Wide Family/DrukWide-HeavyItalic-Trial.otf") format("opentype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Wide';
+  src: url("../fonts/Druk_Collection/Druk Wide Family/DrukWide-Medium-Trial.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Wide';
+  src: url("../fonts/Druk_Collection/Druk Wide Family/DrukWide-MediumItalic-Trial.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Wide';
+  src: url("../fonts/Druk_Collection/Druk Wide Family/DrukWide-Super-Trial.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Druk Wide';
+  src: url("../fonts/Druk_Collection/Druk Wide Family/DrukWide-SuperItalic-Trial.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Futura';
+  src: url("../fonts/futura/Futura Bold font.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Futura';
+  src: url("../fonts/futura/Futura Bold Italic font.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Futura';
+  src: url("../fonts/futura/Futura Book font.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Futura';
+  src: url("../fonts/futura/Futura Book Italic font.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Futura Condensed';
+  src: url("../fonts/futura/Futura-CondensedLight.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Futura';
+  src: url("../fonts/futura/Futura Extra Black font.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Futura';
+  src: url("../fonts/futura/Futura Heavy font.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Futura';
+  src: url("../fonts/futura/Futura Heavy Italic font.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Futura';
+  src: url("../fonts/futura/futura light bt.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Futura';
+  src: url("../fonts/futura/Futura Light Italic font.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Futura';
+  src: url("../fonts/futura/futura medium bt.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Futura Condensed';
+  src: url("../fonts/futura/futura medium condensed bt.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Futura';
+  src: url("../fonts/futura/Futura Medium Italic font.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Futura Condensed';
+  src: url("../fonts/futura/tt0205m_.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist';
+  src: url("../fonts/Geist/Geist-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist Mono';
+  src: url("../fonts/Geist_Mono/GeistMono-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Black-Oblique-Trial-BF651b7fc5608e6.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Black-Trial-BF651b7fc736a5b.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Bold-Oblique-Trial-BF651b7fc5f06a0.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Bold-Trial-BF651b7fc737c57.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim Condensed';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Condensed-Black-Oblique-Trial-BF651b7fc6e312d.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim Condensed';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Condensed-Black-Trial-BF651b7fc6a5bf5.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim Condensed';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Condensed-Bold-Oblique-Trial-BF651b7fc702d7b.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim Condensed';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Condensed-Bold-Trial-BF651b7fc7358e0.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim Condensed';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Condensed-Light-Oblique-Trial-BF651b7fc72774f.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim Condensed';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Condensed-Light-Trial-BF651b7fc73810c.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim Condensed';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Condensed-Medium-Oblique-Trial-BF651b7fc67f44b.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim Condensed';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Condensed-Medium-Trial-BF651b7fc70de01.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim Condensed';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Condensed-Regular-Oblique-Trial-BF651b7fc71cf17.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim Condensed';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Condensed-Regular-Trial-BF651b7fc730eb2.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim Condensed';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Condensed-Thin-Oblique-Trial-BF651b7fc6f3f05.otf") format("opentype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim Condensed';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Condensed-Thin-Trial-BF651b7fc72dc1c.otf") format("opentype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim Condensed';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Condensed-Ultra-Bold-Oblique-Trial-BF651b7fc70416e.otf") format("opentype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim Condensed';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Condensed-Ultra-Bold-Trial-BF651b7fc70e3d4.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim Condensed';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Condensed-Ultra-Light-Oblique-Trial-BF651b7fc714a97.otf") format("opentype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim Condensed';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Condensed-Ultra-Light-Trial-BF651b7fc73b30e.otf") format("opentype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Light-Oblique-Trial-BF651b7fc6b04a3.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Light-Trial-BF651b7fc714941.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Medium-Oblique-Trial-BF651b7fc69eff5.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Medium-Trial-BF651b7fc728fb3.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Regular-Oblique-Trial-BF651b7fc67342f.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Regular-Trial-BF651b7fc71a47d.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Thin-Oblique-Trial-BF651b7fc66311a.otf") format("opentype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Thin-Trial-BF651b7fc728c4c.otf") format("opentype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Ultra-Bold-Oblique-Trial-BF651b7fc60ad12.otf") format("opentype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Ultra-Bold-Trial-BF651b7fc6c21e5.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Ultra-Light-Oblique-Trial-BF651b7fc635c6e.otf") format("opentype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Walsheim';
+  src: url("../fonts/GT Walsheim Font/GT-Walsheim-Ultra-Light-Trial-BF651b7fc72b236.otf") format("opentype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 01';
+  src: url("../fonts/heading_now/HeadingNowTrial-01Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 01';
+  src: url("../fonts/heading_now/HeadingNowTrial-01ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 01';
+  src: url("../fonts/heading_now/HeadingNowTrial-02Light.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 01';
+  src: url("../fonts/heading_now/HeadingNowTrial-02LightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 01';
+  src: url("../fonts/heading_now/HeadingNowTrial-03Book.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 01';
+  src: url("../fonts/heading_now/HeadingNowTrial-03BookItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 01';
+  src: url("../fonts/heading_now/HeadingNowTrial-04Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 01';
+  src: url("../fonts/heading_now/HeadingNowTrial-04RegularItalic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 01';
+  src: url("../fonts/heading_now/HeadingNowTrial-05Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 01';
+  src: url("../fonts/heading_now/HeadingNowTrial-05MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 01';
+  src: url("../fonts/heading_now/HeadingNowTrial-06Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 01';
+  src: url("../fonts/heading_now/HeadingNowTrial-06BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 01';
+  src: url("../fonts/heading_now/HeadingNowTrial-07Extrabold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 01';
+  src: url("../fonts/heading_now/HeadingNowTrial-07ExtraboldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 01';
+  src: url("../fonts/heading_now/HeadingNowTrial-08Heavy.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 01';
+  src: url("../fonts/heading_now/HeadingNowTrial-08HeavyItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 11';
+  src: url("../fonts/heading_now/HeadingNowTrial-11Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 11';
+  src: url("../fonts/heading_now/HeadingNowTrial-11ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 11';
+  src: url("../fonts/heading_now/HeadingNowTrial-12Light.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 11';
+  src: url("../fonts/heading_now/HeadingNowTrial-12LightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 11';
+  src: url("../fonts/heading_now/HeadingNowTrial-13Book.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 11';
+  src: url("../fonts/heading_now/HeadingNowTrial-13BookItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 11';
+  src: url("../fonts/heading_now/HeadingNowTrial-14Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 11';
+  src: url("../fonts/heading_now/HeadingNowTrial-14RegularItalic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 11';
+  src: url("../fonts/heading_now/HeadingNowTrial-15Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 11';
+  src: url("../fonts/heading_now/HeadingNowTrial-15MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 11';
+  src: url("../fonts/heading_now/HeadingNowTrial-16Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 11';
+  src: url("../fonts/heading_now/HeadingNowTrial-16BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 11';
+  src: url("../fonts/heading_now/HeadingNowTrial-17Extrabold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 11';
+  src: url("../fonts/heading_now/HeadingNowTrial-17ExtraboldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 11';
+  src: url("../fonts/heading_now/HeadingNowTrial-18Heavy.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 11';
+  src: url("../fonts/heading_now/HeadingNowTrial-18HeavyItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 21';
+  src: url("../fonts/heading_now/HeadingNowTrial-21Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 21';
+  src: url("../fonts/heading_now/HeadingNowTrial-21ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 21';
+  src: url("../fonts/heading_now/HeadingNowTrial-22Light.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 21';
+  src: url("../fonts/heading_now/HeadingNowTrial-22LightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 21';
+  src: url("../fonts/heading_now/HeadingNowTrial-23Book.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 21';
+  src: url("../fonts/heading_now/HeadingNowTrial-23BookItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 21';
+  src: url("../fonts/heading_now/HeadingNowTrial-24Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 21';
+  src: url("../fonts/heading_now/HeadingNowTrial-24RegularItalic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 21';
+  src: url("../fonts/heading_now/HeadingNowTrial-25Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 21';
+  src: url("../fonts/heading_now/HeadingNowTrial-25MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 21';
+  src: url("../fonts/heading_now/HeadingNowTrial-26Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 21';
+  src: url("../fonts/heading_now/HeadingNowTrial-26BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 21';
+  src: url("../fonts/heading_now/HeadingNowTrial-27Extrabold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 21';
+  src: url("../fonts/heading_now/HeadingNowTrial-27ExtraboldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 21';
+  src: url("../fonts/heading_now/HeadingNowTrial-28Heavy.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 21';
+  src: url("../fonts/heading_now/HeadingNowTrial-28HeavyItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 31';
+  src: url("../fonts/heading_now/HeadingNowTrial-31Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 31';
+  src: url("../fonts/heading_now/HeadingNowTrial-31ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 31';
+  src: url("../fonts/heading_now/HeadingNowTrial-32Light.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 31';
+  src: url("../fonts/heading_now/HeadingNowTrial-32LightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 31';
+  src: url("../fonts/heading_now/HeadingNowTrial-33Book.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 31';
+  src: url("../fonts/heading_now/HeadingNowTrial-33BookItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 31';
+  src: url("../fonts/heading_now/HeadingNowTrial-34Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 31';
+  src: url("../fonts/heading_now/HeadingNowTrial-34RegularItalic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 31';
+  src: url("../fonts/heading_now/HeadingNowTrial-35Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 31';
+  src: url("../fonts/heading_now/HeadingNowTrial-35MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 31';
+  src: url("../fonts/heading_now/HeadingNowTrial-36Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 31';
+  src: url("../fonts/heading_now/HeadingNowTrial-36BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 31';
+  src: url("../fonts/heading_now/HeadingNowTrial-37Extrabold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 31';
+  src: url("../fonts/heading_now/HeadingNowTrial-37ExtraboldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 31';
+  src: url("../fonts/heading_now/HeadingNowTrial-38Heavy.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 31';
+  src: url("../fonts/heading_now/HeadingNowTrial-38HeavyItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 41';
+  src: url("../fonts/heading_now/HeadingNowTrial-41Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 41';
+  src: url("../fonts/heading_now/HeadingNowTrial-41ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 41';
+  src: url("../fonts/heading_now/HeadingNowTrial-42Light.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 41';
+  src: url("../fonts/heading_now/HeadingNowTrial-42LightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 41';
+  src: url("../fonts/heading_now/HeadingNowTrial-43Book.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 41';
+  src: url("../fonts/heading_now/HeadingNowTrial-43BookItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 41';
+  src: url("../fonts/heading_now/HeadingNowTrial-44Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 41';
+  src: url("../fonts/heading_now/HeadingNowTrial-44RegularItalic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 41';
+  src: url("../fonts/heading_now/HeadingNowTrial-45Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 41';
+  src: url("../fonts/heading_now/HeadingNowTrial-45MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 41';
+  src: url("../fonts/heading_now/HeadingNowTrial-46Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 41';
+  src: url("../fonts/heading_now/HeadingNowTrial-46BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 41';
+  src: url("../fonts/heading_now/HeadingNowTrial-47Extrabold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 41';
+  src: url("../fonts/heading_now/HeadingNowTrial-47ExtraboldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 41';
+  src: url("../fonts/heading_now/HeadingNowTrial-48Heavy.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 41';
+  src: url("../fonts/heading_now/HeadingNowTrial-48HeavyItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 51';
+  src: url("../fonts/heading_now/HeadingNowTrial-51Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 51';
+  src: url("../fonts/heading_now/HeadingNowTrial-51ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 51';
+  src: url("../fonts/heading_now/HeadingNowTrial-52Light.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 51';
+  src: url("../fonts/heading_now/HeadingNowTrial-52LightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 51';
+  src: url("../fonts/heading_now/HeadingNowTrial-53Book.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 51';
+  src: url("../fonts/heading_now/HeadingNowTrial-53BookItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 51';
+  src: url("../fonts/heading_now/HeadingNowTrial-54Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 51';
+  src: url("../fonts/heading_now/HeadingNowTrial-54RegularItalic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 51';
+  src: url("../fonts/heading_now/HeadingNowTrial-55Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 51';
+  src: url("../fonts/heading_now/HeadingNowTrial-55MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 51';
+  src: url("../fonts/heading_now/HeadingNowTrial-56Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 51';
+  src: url("../fonts/heading_now/HeadingNowTrial-56BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 51';
+  src: url("../fonts/heading_now/HeadingNowTrial-57Extrabold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 51';
+  src: url("../fonts/heading_now/HeadingNowTrial-57ExtraboldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 51';
+  src: url("../fonts/heading_now/HeadingNowTrial-58Heavy.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 51';
+  src: url("../fonts/heading_now/HeadingNowTrial-58HeavyItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 61';
+  src: url("../fonts/heading_now/HeadingNowTrial-61Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 61';
+  src: url("../fonts/heading_now/HeadingNowTrial-61ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 61';
+  src: url("../fonts/heading_now/HeadingNowTrial-62Light.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 61';
+  src: url("../fonts/heading_now/HeadingNowTrial-62LightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 61';
+  src: url("../fonts/heading_now/HeadingNowTrial-63Book.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 61';
+  src: url("../fonts/heading_now/HeadingNowTrial-63BookItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 61';
+  src: url("../fonts/heading_now/HeadingNowTrial-64Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 61';
+  src: url("../fonts/heading_now/HeadingNowTrial-64RegularItalic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 61';
+  src: url("../fonts/heading_now/HeadingNowTrial-65Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 61';
+  src: url("../fonts/heading_now/HeadingNowTrial-65MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 61';
+  src: url("../fonts/heading_now/HeadingNowTrial-66Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 61';
+  src: url("../fonts/heading_now/HeadingNowTrial-66BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 61';
+  src: url("../fonts/heading_now/HeadingNowTrial-67Extrabold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 61';
+  src: url("../fonts/heading_now/HeadingNowTrial-67ExtraboldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 61';
+  src: url("../fonts/heading_now/HeadingNowTrial-68Heavy.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Heading Now 61';
+  src: url("../fonts/heading_now/HeadingNowTrial-68HeavyItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Helvetica';
+  src: url("../fonts/helvetica-255/Helvetica.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Helvetica';
+  src: url("../fonts/helvetica-255/Helvetica-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Helvetica';
+  src: url("../fonts/helvetica-255/Helvetica-Oblique.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Helvetica';
+  src: url("../fonts/helvetica-255/Helvetica-BoldOblique.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Helvetica';
+  src: url("../fonts/helvetica-255/helvetica-light-587ebe5a59211.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Helvetica Compressed';
+  src: url("../fonts/helvetica-255/helvetica-compressed-5871d14b6903a.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Helvetica Rounded';
+  src: url("../fonts/helvetica-255/helvetica-rounded-bold-5871d05ead8de.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Koowachi';
+  src: url("../fonts/koowachi/Koowachi PERSONAL USE ONLY!.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

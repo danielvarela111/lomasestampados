@@ -14,13 +14,13 @@ const {
   image = await Astro.slots.render('image'),
 
   id,
-  bg = await Astro.slots.render('bg'),
+  bg = await Astro.slots.render('bg-page'),
 } = Astro.props;
 ---
 
 <section class="relative md:-mt-[76px] not-prose" {...id ? { id } : {}}>
   <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
-    <slot name="bg">
+    <slot name="">
       {bg ? <Fragment set:html={bg} /> : null}
     </slot>
   </div>

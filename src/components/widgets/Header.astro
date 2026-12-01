@@ -12,14 +12,15 @@ interface Props {
 }
 
 const {
-  brandName = 'LO+ ESTAMPADOS',
+  brandName = 'LOMAS EST.',
   cartCount = 2,
   navItems = [
-    { label: 'New Arrivals', href: '/new-arrivals', tag: 'AW25' },
-    { label: 'Ready to Wear', href: '/ready-to-wear' },
-    { label: 'Leather Goods', href: '/leather-goods' },
-    { label: 'Footwear', href: '/footwear' },
-    { label: 'Atelier & Heritage', href: '/atelier' },
+    { label: 'Combos', href: '/atelier' },
+    { label: 'Remeras personalizadas', href: '/new-arrivals' },
+    { label: 'Remeras Anime', href: '/ready-to-wear' },
+    { label: 'Remeras Basquet', href: '/leather-goods' },
+    { label: 'Remeras Rock', href: '/footwear' },
+
   ],
 } = Astro.props;
 ---
@@ -91,7 +92,7 @@ const {
     >
       <div class="nav-panel-inner">
         <div class="nav-primary-col">
-          <p class="nav-eyebrow">Collections</p>
+          <p class="nav-eyebrow"></p>
           <ul class="nav-list">
             {
               navItems.map((item, index) => (
