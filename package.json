@@ -1,5 +1,5 @@
 {
-  "name": "starry-solstice",
+  "name": "lomasestampados",
   "version": "1.0.0-beta.52",
   "description": "AstroWind: A free template using Astro 5.0 and Tailwind CSS. Astro starter theme.",
   "type": "module",
@@ -11,8 +11,8 @@
     "start": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "deploy": "astro build && pnpm exec wrangler pages deploy dist",
     "preview:cloudflare": "wrangler pages dev dist",
-    "deploy": "astro build && wrangler pages deploy dist",
     "cf-typegen": "wrangler types",
     "astro": "astro",
     "check": "npm run check:astro && npm run check:eslint && npm run check:prettier",
@@ -67,6 +67,7 @@
     "tailwindcss": "^3.4.17",
     "typescript": "^5.8.3",
     "typescript-eslint": "^8.39.0",
-    "unist-util-visit": "^5.0.0"
+    "unist-util-visit": "^5.0.0",
+    "wrangler": "^4.169.1"
   }
 }
