@@ -24,7 +24,7 @@ export default defineConfig({
   output: 'server',
     adapter: cloudflare({
     platformProxy: {
-      enabled: true, // Lets you test D1 and R2 locally with `npm run dev`
+      enabled: true, 
     },
   }),
   integrations: [
@@ -95,12 +95,12 @@ export default defineConfig({
       },
     },
     build: {
-      cssMinify: 'lightningcss',
+     // cssMinify: 'lightningcss',
     },
   },
 
   build: {
-    inlineStylesheets: 'auto',
+    inlineStylesheets: 'never',
   },
 
   prefetch: {
