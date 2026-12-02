@@ -5,6 +5,17 @@
 @tailwind utilities;
 
 @layer utilities {
+
+  .C-1 {
+    background-color: var(--aw-color-1);
+  }
+  .C-2 {
+    background-color: var(--aw-color-2);
+  }
+  .C-3 {
+    background-color: var(--aw-color-3);
+  }
+  
   .bg-page {
     background-color: var(--aw-color-bg-page);
   }

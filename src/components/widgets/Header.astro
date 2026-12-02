@@ -14,7 +14,7 @@ interface Props {
 }
 
 const {
-  brandName = 'LOMAS EST.',
+  brandName = 'LO MAS EST.',
   cartCount = 2,
   navItems = [
     { label: 'Remeras personalizadas', href: '/new-arrivals' },
@@ -32,13 +32,12 @@ const {
 
   <!-- Centered expanding white container -->
   <div
-    class="nav-shell"
+    class="nav-shell !bg-white"
     data-nav-shell
     data-open="false"
   >
     <!-- Persistent Top Bar -->
     <div class="bg-orange-500 nav-topbar">
-
 
       <!-- Center: Brand Logo (always geometrically centered) -->
       <a href="/" class="!text-white brand-logo text-5xl font-bold  font-heading-now-31 italic " aria-label={`${brandName} Home`}>LOMAS EST.
@@ -91,20 +90,22 @@ const {
     <!-- Expandable Navigation Panel -->
     <nav
       id="luxury-nav-panel"
-      class="nav-panel"
+      class="nav-panel "
       aria-label="Primary navigation"
       aria-hidden="true"
       inert
       data-nav-panel
     >
-      <div class="nav-panel-inner">
+      <div class="!bg-white nav-panel-inner ">
+
+        <!-- MENU LINEA 1 -->
         <div class="nav-primary-col">
-          <p class="nav-eyebrow ">REMERAS</p>
+          <p class="nav-eyebrow mb-4 md:mt-0 ">REMERAS</p>
           <ul class="nav-list">
             {
               navItems.map((item, index) => (
                 <li
-                  class="nav-item text-5xl font-bold uppercase font-heading-now-51 "
+                  class="text-sm nav-item md:text-2xl lg:text-4xl font-bold uppercase font-heading-now-51 "
                   style={`--stagger: ${index * 45}ms;`}
                 >
                   <a href={item.href} class="nav-link">
@@ -117,26 +118,68 @@ const {
           </ul>
         </div>
 
-        <div class="nav-secondary-col">
-          <div class="featured-card">
-            <p class="nav-eyebrow">Editorial</p>
-            <h2 class="featured-title">Monolith Silhouette — Autumn / Winter</h2>
-            <p class="featured-copy">
-              Architectural tailoring crafted in double-faced wool and structured calfskin.
-            </p>
-            <a href="/editorial/monolith" class="featured-cta">
-              Explore Campaign <span aria-hidden="true">→</span>
-            </a>
-          </div>
-
-          <div class="nav-meta-links">
-            <a href="/search">Search</a>
-            <a href="/account">Account</a>
-            <a href="/boutiques">Boutiques</a>
-            <a href="/client-services">Client Services</a>
-          </div>
+        <!-- MENU LINEA 2 -->
+        <div class="nav-primary-col">
+          <p class="nav-eyebrow mb-4 md:mt-0 ">REMERAS</p>
+          <ul class="nav-list">
+            {
+              navItems.map((item, index) => (
+                <li
+                  class="text-sm nav-item md:text-2xl lg:text-4xl font-bold uppercase font-heading-now-51 "
+                  style={`--stagger: ${index * 45}ms;`}
+                >
+                  <a href={item.href} class="nav-link">
+                    <span class="nav-link-text">{item.label}</span>
+                    {item.tag && <span class="nav-link-tag">{item.tag}</span>}
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
         </div>
+
+        <!-- MENU LINEA 3 -->
+        <div class="nav-primary-col">
+          <p class="nav-eyebrow mb-4 md:mt-0 ">REMERAS</p>
+          <ul class="nav-list">
+            {
+              navItems.map((item, index) => (
+                <li
+                  class="text-sm nav-item md:text-2xl lg:text-4xl font-bold uppercase font-heading-now-51 "
+                  style={`--stagger: ${index * 45}ms;`}
+                >
+                  <a href={item.href} class="nav-link">
+                    <span class="nav-link-text">{item.label}</span>
+                    {item.tag && <span class="nav-link-tag">{item.tag}</span>}
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+          <!-- EDITORIAL MENU FOOTER -->
+        </div >
+
+        <!-- MENU FOOTER -->
+        <div class="font-heading-now-51">
+              <p class="nav-eyebrow">Editorial</p>
+              <h2 class="featured-title">Monolith Silhouette — Autumn / Winter</h2>
+              <p class="featured-copy">
+                Architectural tailoring crafted in double-faced wool and structured calfskin.
+              </p>
+              <a href="/editorial/monolith" class="featured-cta">
+                Explore Campaign <span aria-hidden="true">→</span>
+              </a>
+        </div>
+
+        <!-- MENU FOOTER -->
+        <div class=" nav-meta-links">
+          <a href="/search">Search</a>
+          <a href="/account">Account</a>
+          <a href="/boutiques">Boutiques</a>
+          <a href="/client-services">Client Services</a>
+        </div> 
       </div>
+
     </nav>
   </div>
 </header>
@@ -454,7 +497,7 @@ const {
 
   @media (min-width: 768px) {
     .nav-panel-inner {
-      grid-template-columns: 1.25fr 1fr;
+      grid-template-columns: 1fr 1fr 1fr;
       gap: 3rem;
       padding: 2.5rem 2rem;
     }
