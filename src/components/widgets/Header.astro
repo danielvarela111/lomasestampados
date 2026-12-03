@@ -40,8 +40,8 @@ const {
     <!-- Persistent Top Bar -->
     <div class="bg-orange-500 nav-topbar">
 
-      <!-- Center: Brand Logo (always geometrically centere) -->
-      <a href="/" class="!text-white brand-logo text-5xl font-heading-now-31 italic " aria-label={`${brandName} Home`}>LOMAS EST.
+      <!-- Center: Brand Logo (always geometrically centered) -->
+      <a href="/" class="!text-white brand-logo text-5xl font-bold font-heading-now-31 italic " aria-label={`${brandName} Home`}>LOMAS EST.
         <span class="brand-text"></span>
       </a>
       
@@ -96,6 +96,7 @@ const {
       aria-hidden="true"
       inert
       data-nav-panel
+      data-lenis-prevent
     >
       <div class="!bg-white nav-panel-inner ">
 
@@ -277,10 +278,11 @@ const {
   /* OPEN: 1) Expand width & radius first, 2) Expand height after --step-delay */
   .nav-shell[data-open='true'] {
     width: calc(100% - 1.5rem);
-    height: min(calc(100dvh - 2rem), max(420px, 75dvh));
+    /* height: min(calc(100dvh - 2rem), max(420px, 75dvh)); */
+      height: calc(100dvh - 2rem);
     border-radius: 16px;
     box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
-
+    overflow: hidden;
     transition:
       width var(--side-duration) var(--ease-luxury) 0ms,
       border-radius var(--side-duration) var(--ease-luxury) 0ms,
@@ -468,7 +470,12 @@ const {
 
   .nav-panel {
     flex: 1 1 auto;
+    min-height: 0;
     overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
     opacity: 0;
     transform: translateY(10px);
     visibility: hidden;
@@ -477,9 +484,17 @@ const {
     transform 220ms var(--ease-luxury) 0ms,
     visibility 0s linear var(--drop-duration);
   }
-
+  .nav-panel::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+  .nav-shell[data-open='true'] {
+    overscroll-behavior: contain;
+  }
   .nav-shell[data-open='true'] .nav-panel {
     opacity: 1;
+    overscroll-behavior: contain;
     transform: translateY(0);
     visibility: visible;
     transition:
@@ -489,7 +504,7 @@ const {
   }
 
   .nav-panel-inner {
-    height: 100%;
+    min-height: 100%;
     display: grid;
     grid-template-columns: 1fr;
     gap: 2rem;
@@ -663,12 +678,16 @@ const {
       );
       panel.setAttribute('aria-hidden', String(!isOpen));
 
+      const lenis = (window as Window & { lenis?: { stop: () => void; start: () => void } }).lenis;
+
       if (isOpen) {
         panel.removeAttribute('inert');
         document.body.style.overflow = 'hidden';
+        lenis?.stop();
       } else {
         panel.setAttribute('inert', '');
         document.body.style.overflow = '';
+        lenis?.start();
       }
     };
 
@@ -690,3 +709,4 @@ const {
   initLuxuryHeader();
   document.addEventListener('astro:after-swap', initLuxuryHeader);
 </script>
+

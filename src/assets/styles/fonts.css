@@ -1139,15 +1139,15 @@
   src: url("../fonts/heading_now/HeadingNowTrial-34RegularItalic.ttf") format("truetype");
   font-weight: 400;
   font-style: italic;
-  font-display: block;
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'Heading Now 31';
   src: url("../fonts/heading_now/HeadingNowTrial-35Medium.ttf") format("truetype");
   font-weight: 500;
-  font-style: italic;
-  font-display: block;
+  font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
