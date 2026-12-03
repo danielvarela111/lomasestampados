@@ -182,7 +182,12 @@ const {
       </div>
    
     </nav>
+
+    <!-- Persistent Bottom Bar (mirror of top bar) 
+    <div class="bg-orange-500 nav-bottombar">
+    </div> -->
   </div>
+
 </header>
 
 <style>
@@ -278,16 +283,16 @@ const {
   /* OPEN: 1) Expand width & radius first, 2) Expand height after --step-delay */
   .nav-shell[data-open='true'] {
     width: calc(100% - 1.5rem);
-    /* height: min(calc(100dvh - 2rem), max(420px, 75dvh)); */
-      height: calc(100dvh - 2rem);
+    height: min(calc(100dvh - 2rem), max(420px, 75dvh));
+    /* height: calc(100dvh - 2rem); */
     border-radius: 16px;
     box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
     overflow: hidden;
     transition:
-      width var(--side-duration) var(--ease-luxury) 0ms,
-      border-radius var(--side-duration) var(--ease-luxury) 0ms,
-      height var(--drop-duration) var(--ease-luxury) var(--step-delay),
-      box-shadow var(--drop-duration) var(--ease-luxury) var(--step-delay);
+    width var(--side-duration) var(--ease-luxury) 0ms,
+    border-radius var(--side-duration) var(--ease-luxury) 0ms,
+    height var(--drop-duration) var(--ease-luxury) var(--step-delay),
+    box-shadow var(--drop-duration) var(--ease-luxury) var(--step-delay);
   }
 
   @media (min-width: 768px) {
@@ -317,6 +322,31 @@ const {
 
   @media (min-width: 1024px) {
     .nav-topbar {
+      padding-inline: 1.5rem;
+    }
+  }
+
+  /* =========================
+     Bottom Bar (mirror of top bar)
+     ========================= */
+  .nav-bottombar {
+    position: relative;
+    flex-shrink: 0;
+    height: var(--bar-height);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: 1.25rem;
+    border-top: 1px solid transparent;
+    transition: border-color var(--duration) var(--ease-luxury);
+  }
+
+  .nav-shell[data-open='true'] .nav-bottombar {
+    border-top-color: var(--border);
+  }
+
+  @media (min-width: 1024px) {
+    .nav-bottombar {
       padding-inline: 1.5rem;
     }
   }
@@ -663,19 +693,21 @@ const {
     header.dataset.initialized = 'true';
 
     const shell = header.querySelector<HTMLElement>('[data-nav-shell]');
-    const toggle = header.querySelector<HTMLButtonElement>('[data-menu-toggle]');
+    const toggles = Array.from(header.querySelectorAll<HTMLButtonElement>('[data-menu-toggle]'));
     const panel = header.querySelector<HTMLElement>('[data-nav-panel]');
     const backdrop = header.querySelector<HTMLElement>('[data-backdrop]');
 
-    if (!shell || !toggle || !panel || !backdrop) return;
+    if (!shell || !toggles.length || !panel || !backdrop) return;
 
     const setOpen = (isOpen: boolean) => {
       shell.dataset.open = String(isOpen);
-      toggle.setAttribute('aria-expanded', String(isOpen));
-      toggle.setAttribute(
-        'aria-label',
-        isOpen ? 'Close navigation menu' : 'Open navigation menu'
-      );
+      toggles.forEach((toggle) => {
+        toggle.setAttribute('aria-expanded', String(isOpen));
+        toggle.setAttribute(
+          'aria-label',
+          isOpen ? 'Close navigation menu' : 'Open navigation menu'
+        );
+      });
       panel.setAttribute('aria-hidden', String(!isOpen));
 
       const lenis = (window as Window & { lenis?: { stop: () => void; start: () => void } }).lenis;
@@ -691,9 +723,11 @@ const {
       }
     };
 
-    toggle.addEventListener('click', () => {
-      const isCurrentlyOpen = shell.dataset.open === 'true';
-      setOpen(!isCurrentlyOpen);
+    toggles.forEach((toggle) => {
+      toggle.addEventListener('click', () => {
+        const isCurrentlyOpen = shell.dataset.open === 'true';
+        setOpen(!isCurrentlyOpen);
+      });
     });
 
     backdrop.addEventListener('click', () => setOpen(false));
@@ -701,7 +735,7 @@ const {
     document.addEventListener('keydown', (e: KeyboardEvent) => {
       if (e.key === 'Escape' && shell.dataset.open === 'true') {
         setOpen(false);
-        toggle.focus();
+        toggles[0]?.focus();
       }
     });
   }
