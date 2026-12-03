@@ -14,7 +14,7 @@ interface Props {
 }
 
 const {
-  brandName = 'LO MAS EST.',
+  brandName = 'LOMAS EST.',
   cartCount = 2,
   navItems = [
     { label: 'Remeras personalizadas', href: '/new-arrivals' },
@@ -27,6 +27,7 @@ const {
 ---
 
 <header class="site-header" data-header>
+
   <!-- Backdrop scrim -->
   <div class="header-backdrop" data-backdrop aria-hidden="true"></div>
 
@@ -39,8 +40,8 @@ const {
     <!-- Persistent Top Bar -->
     <div class="bg-orange-500 nav-topbar">
 
-      <!-- Center: Brand Logo (always geometrically centered) -->
-      <a href="/" class="!text-white brand-logo text-5xl font-bold  font-heading-now-31 italic " aria-label={`${brandName} Home`}>LOMAS EST.
+      <!-- Center: Brand Logo (always geometrically centere) -->
+      <a href="/" class="!text-white brand-logo text-5xl font-heading-now-31 italic " aria-label={`${brandName} Home`}>LOMAS EST.
         <span class="brand-text"></span>
       </a>
       
@@ -100,16 +101,16 @@ const {
 
         <!-- MENU LINEA 1 -->
         <div class="nav-primary-col">
-          <p class="nav-eyebrow mb-4 md:mt-0 ">REMERAS</p>
+          <p class="nav-eyebrow text-gray-400 font-helvetica tracking-widest text-md font-medium  mb-3 md:mt-0 ">REMERAS</p>
           <ul class="nav-list">
             {
               navItems.map((item, index) => (
                 <li
-                  class="text-sm nav-item md:text-2xl lg:text-4xl font-bold uppercase font-heading-now-51 "
+                  class=" nav-item  "
                   style={`--stagger: ${index * 45}ms;`}
                 >
                   <a href={item.href} class="nav-link">
-                    <span class="nav-link-text">{item.label}</span>
+                    <span class="nav-link-text text-3xl md:text-2xl lg:text-4xl py-[0.10rem] uppercase font-heading-now-51 italic font-normal">{item.label}</span>
                     {item.tag && <span class="nav-link-tag">{item.tag}</span>}
                   </a>
                 </li>
@@ -120,16 +121,16 @@ const {
 
         <!-- MENU LINEA 2 -->
         <div class="nav-primary-col">
-          <p class="nav-eyebrow mb-4 md:mt-0 ">REMERAS</p>
+          <p class="nav-eyebrow text-gray-400 font-helvetica tracking-widest text-md font-medium  mb-3 md:mt-0 ">REMERAS</p>
           <ul class="nav-list">
             {
               navItems.map((item, index) => (
                 <li
-                  class="text-sm nav-item md:text-2xl lg:text-4xl font-bold uppercase font-heading-now-51 "
+                  class=" nav-item  "
                   style={`--stagger: ${index * 45}ms;`}
                 >
                   <a href={item.href} class="nav-link">
-                    <span class="nav-link-text">{item.label}</span>
+                    <span class="nav-link-text text-3xl md:text-2xl lg:text-4xl py-[0.10rem] uppercase font-heading-now-51 italic font-normal">{item.label}</span>
                     {item.tag && <span class="nav-link-tag">{item.tag}</span>}
                   </a>
                 </li>
@@ -140,46 +141,45 @@ const {
 
         <!-- MENU LINEA 3 -->
         <div class="nav-primary-col">
-          <p class="nav-eyebrow mb-4 md:mt-0 ">REMERAS</p>
+          <p class="nav-eyebrow text-gray-400 font-helvetica tracking-widest text-md font-medium  mb-3 md:mt-0 ">REMERAS</p>
           <ul class="nav-list">
             {
               navItems.map((item, index) => (
                 <li
-                  class="text-sm nav-item md:text-2xl lg:text-4xl font-bold uppercase font-heading-now-51 "
+                  class=" nav-item  "
                   style={`--stagger: ${index * 45}ms;`}
                 >
                   <a href={item.href} class="nav-link">
-                    <span class="nav-link-text">{item.label}</span>
+                    <span class="nav-link-text text-3xl md:text-2xl lg:text-4xl py-[0.10rem] uppercase font-heading-now-51 italic font-normal">{item.label}</span>
                     {item.tag && <span class="nav-link-tag">{item.tag}</span>}
                   </a>
                 </li>
               ))
             }
           </ul>
-          <!-- EDITORIAL MENU FOOTER -->
-        </div >
-
-        <!-- MENU FOOTER -->
-        <div class="font-heading-now-51">
-              <p class="nav-eyebrow">Editorial</p>
-              <h2 class="featured-title">Monolith Silhouette — Autumn / Winter</h2>
-              <p class="featured-copy">
-                Architectural tailoring crafted in double-faced wool and structured calfskin.
-              </p>
-              <a href="/editorial/monolith" class="featured-cta">
-                Explore Campaign <span aria-hidden="true">→</span>
-              </a>
         </div>
 
-        <!-- MENU FOOTER -->
+        <!-- MENU FOOTER
+        <div class="font-heading-now-51">
+          <p class="nav-eyebrow">Editorial</p>
+          <h2 class="featured-title">Monolith Silhouette — Autumn / Winter</h2>
+          <p class="featured-copy">
+            Architectural tailoring crafted in double-faced wool and structured calfskin.
+          </p>
+          <a href="/editorial/monolith" class="featured-cta">
+            Explore Campaign <span aria-hidden="true">→</span>
+          </a>
+        </div> 
+
         <div class=" nav-meta-links">
           <a href="/search">Search</a>
           <a href="/account">Account</a>
           <a href="/boutiques">Boutiques</a>
           <a href="/client-services">Client Services</a>
         </div> 
+        -->
       </div>
-
+   
     </nav>
   </div>
 </header>
@@ -465,6 +465,7 @@ const {
 /* =========================
      Expanded Dropdown Panel
      ========================= */
+
   .nav-panel {
     flex: 1 1 auto;
     overflow-y: auto;
@@ -472,9 +473,9 @@ const {
     transform: translateY(10px);
     visibility: hidden;
     transition:
-      opacity 180ms var(--ease-luxury) 0ms,
-      transform 220ms var(--ease-luxury) 0ms,
-      visibility 0s linear var(--drop-duration);
+    opacity 180ms var(--ease-luxury) 0ms,
+    transform 220ms var(--ease-luxury) 0ms,
+    visibility 0s linear var(--drop-duration);
   }
 
   .nav-shell[data-open='true'] .nav-panel {
@@ -482,9 +483,9 @@ const {
     transform: translateY(0);
     visibility: visible;
     transition:
-      opacity 300ms var(--ease-luxury) calc(var(--step-delay) + 120ms),
-      transform 340ms var(--ease-luxury) calc(var(--step-delay) + 100ms),
-      visibility 0s linear 0s;
+    opacity 300ms var(--ease-luxury) calc(var(--step-delay) + 120ms),
+    transform 340ms var(--ease-luxury) calc(var(--step-delay) + 100ms),
+    visibility 0s linear 0s;
   }
 
   .nav-panel-inner {
@@ -510,12 +511,7 @@ const {
   }
 
   .nav-eyebrow {
-    margin: 0 0 0.000001 rem;
-    font-size: 0.700rem;
-    font-weight: 600;
-    letter-spacing: 0.15em;
     text-transform: uppercase;
-    color: var(--muted);
   }
 
   .nav-list {
@@ -528,26 +524,25 @@ const {
   }
 
   .nav-item {
-      opacity: 0;
-      transform: translateY(12px);
-      transition:
-        opacity 160ms var(--ease-luxury) 0ms,
-        transform 180ms var(--ease-luxury) 0ms;
-    }
+    opacity: 0;
+    transform: translateY(12px);
+    transition:
+    opacity 160ms var(--ease-luxury) 0ms,
+    transform 180ms var(--ease-luxury) 0ms;
+  }
 
   .nav-shell[data-open='true'] .nav-item {
     opacity: 1;
     transform: translateY(0);
     transition:
-      opacity 280ms var(--ease-luxury) calc(var(--step-delay) + 140ms + var(--stagger, 0ms)),
-      transform 340ms var(--ease-luxury) calc(var(--step-delay) + 140ms + var(--stagger, 0ms));
+    opacity 280ms var(--ease-luxury) calc(var(--step-delay) + 140ms + var(--stagger, 0ms)),
+    transform 340ms var(--ease-luxury) calc(var(--step-delay) + 140ms + var(--stagger, 0ms));
   }
 
   .nav-link {
     display: inline-flex;
     align-items: baseline;
     gap: 0.75rem;
-    padding-block: 0.35rem;
     color: var(--shell-fg);
     text-decoration: none;
     font-size: clamp(1.375rem, 2.6vw, 2.25rem);
