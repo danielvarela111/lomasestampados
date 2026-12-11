@@ -11,26 +11,29 @@ const {
   content = await Astro.slots.render('content'),
   actions = await Astro.slots.render('actions'),
   image = await Astro.slots.render('image'),
-
   id,
-  bg = await Astro.slots.render('bg-page'),
+  bg = await Astro.slots.render('bg'),
 } = Astro.props;
 ---
 
-<section class="!bg-page relative md:-mt-[76px] not-prose" {...id ? { id } : {}}>
-  <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
-    <slot name="">
-      {bg ? <Fragment set:html={bg} /> : null}
-    </slot>
-  </div>
+<section class="!C-BG relative mt-28 md:mt-1 not-prose" {...id ? { id } : {}}>
+
+  <div class="md:hidden absolute inset-x-0 -top-28 h-28 " aria-hidden="true"></div>
+
   <div class="relative max-w-7xl mx-auto px-4 sm:px-6">
-    <div class="pt-0 md:pt-[76px] pointer-events-none"></div>
-    <div class="py-12 md:py-20">
-      <!-- <div class="text-center pb-10 md:pb-16 max-w-5xl mx-auto">
+    <div class="pt-0 md:pt-24 pointer-events-none"></div>
+    <div class="md:py-20 lg:py-0 lg:flex lg:items-center lg:gap-8">      
+
+      <!-- LEFT TITLE AND PARA -->
+       
+       <div class="basis-1/2 text-center lg:text-left pb-10 md:pb-16 mx-auto">
+        <h2 class="text-[#E50914] italic h-7 text-xs font-bold" >LOS MEJORES PRECIOS DE ZONA SUR EN</h2>
         {
           tagline && (
             <p
-              class="text-base text-secondary dark:text-blue-200 font-bold tracking-wide uppercase intersect-once intersect-quarter motion-safe:md:opacity-0 motion-safe:md:intersect:animate-fade"
+              class="text-base text-secondary dark:text-blue-200 font-bold
+               tracking-wide uppercase intersect-once motion-safe:md:intersect:animate-fade 
+               motion-safe:md:opacity-0 intersect-quarter"
               set:html={tagline}
             />
           )
@@ -38,61 +41,62 @@ const {
         {
           title && (
             <h1
-              class="text-5xl md:text-6xl font-bold leading-tighter tracking-tighter mb-4 font-heading dark:text-gray-200 intersect-once intersect-quarter motion-safe:md:opacity-0 motion-safe:md:intersect:animate-fade"
+              class=" font-druk italic text-6xl md:text-8xl font-bold leading-tighter 
+              tracking-normal mb-4 dark:text-gray-200 intersect-once motion-safe:md:intersect:animate-fade 
+              motion-safe:md:opacity-0 intersect-quarter"
               set:html={title}
             />
           )
         }
-        <div class="max-w-3xl mx-auto">
+
+        <!-- PARA & BUTTON -->
+      <div class=" max-w-3xl mx-auto lg:max-w-none">
           {
             subtitle && (
               <p
-                class="text-xl text-muted mb-6 dark:text-slate-300 intersect-once intersect-quarter motion-safe:md:opacity-0 motion-safe:md:intersect:animate-fade"
+                class="text-xl text-muted mb-6 dark:text-slate-300 
+                intersect-once motion-safe:md:intersect:animate-fade 
+                motion-safe:md:opacity-0 intersect-quarter"
                 set:html={subtitle}
               />
             )
           }
-          {
-            actions && (
-              <div class="max-w-xs sm:max-w-md m-auto flex flex-nowrap flex-col sm:flex-row sm:justify-center gap-4 intersect-once intersect-quarter motion-safe:md:opacity-0 motion-safe:md:intersect:animate-fade">
-                {Array.isArray(actions) ? (
-                  actions.map((action) => (      
-                    <div class="flex w-full sm:w-auto">
-                      <Button {...(action || {})} class="w-full sm:mb-0" />
-                    </div>
-                  ))
-                ) : (
-                  <Fragment set:html={actions} />
-                )}
-              </div>
-            )
-          }
-        </div>
+
+         <Button   
+            class="bg-[#E50914] font-heading-now-31 text-5xl italic font-bold text-white w-full py-4 sm:mb-0 mt-4" 
+            text='PEDI TU REMERA'
+          />
+   
+      </div>  
+
         {content && <Fragment set:html={content} />}
-      </div> -->
-      <div
-        class="intersect-once intersect-no-queue intersect-quarter motion-safe:md:opacity-0 motion-safe:md:intersect:animate-fade"
-      >
-        <!-- {
+
+      </div> 
+
+      <!-- IMAGE -->
+      <div class="basis-8/12">
+        {
           image && (
-            <div class="relative m-auto max-w-5xl">
+            <div class="relative m-auto intersect-once intersect-no-queue motion-safe:md:intersect:animate-fade motion-safe:md:opacity-0 intersect-quarter">
               {typeof image === 'string' ? (
                 <Fragment set:html={image} />
               ) : (
                 <Image
-                  class="mx-auto rounded-md w-full"
-                  widths={[400, 768, 1024, 2040]}
+                  class="mx-auto rounded-md w-full h-auto object-contain"
+                  widths={[400, 768, 2024, 3040]}
                   sizes="(max-width: 767px) 400px, (max-width: 1023px) 768px, (max-width: 2039px) 1024px, 2040px"
                   loading="eager"
-                  width={1024}
-                  height={576}
+                  width={1200}
+                  height={800}
                   {...image}
                 />
               )}
             </div>
           )
-        } -->
+        }
       </div>
+      
     </div>
   </div>
+  
 </section>
