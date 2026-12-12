@@ -258,7 +258,7 @@ Main hero section with title, subtitle, actions, and image
 
 **Slots:** `title`, `subtitle`, `content`, `actions`, `image`, `bg`
 
-### Hero2 (`@/components/widgets/Hero2.astro`)
+### Hero (`@/components/widgets/Hero.astro`)
 Alternative hero layout
 
 ### HeroText (`@/components/widgets/HeroText.astro`)
