@@ -19,21 +19,23 @@ const {
 <section class="!C-BG relative mt-28 md:mt-1 not-prose" {...id ? { id } : {}}>
 
   <div class="md:hidden absolute inset-x-0 -top-28 h-28 " aria-hidden="true"></div>
-
+  
   <div class="relative max-w-7xl mx-auto px-4 sm:px-6">
+
     <div class="pt-0 md:pt-24 pointer-events-none"></div>
     <div class="md:py-20 lg:py-0 lg:flex lg:items-center lg:gap-8">      
 
       <!-- LEFT TITLE AND PARA -->
        
        <div class="basis-1/2 text-center lg:text-left pb-10 md:pb-16 mx-auto">
-        <h2 class="text-[#E50914] italic h-7 text-xs font-bold" >LOS MEJORES PRECIOS DE ZONA SUR EN</h2>
+        <h2 class="text-[#E50914] italic h-7 text-xs font-bold intersect-once motion-safe:intersect:animate-fade 
+              motion-safe:opacity-0" >LOS MEJORES PRECIOS DE ZONA SUR EN</h2>
         {
           tagline && (
             <p
               class="text-base text-secondary dark:text-blue-200 font-bold
-               tracking-wide uppercase intersect-once motion-safe:md:intersect:animate-fade 
-               motion-safe:md:opacity-0 intersect-quarter"
+               tracking-wide uppercase intersect-once intersect-once motion-safe:intersect:animate-fade 
+               motion-safe:opacity-0 intersect-quarter"
               set:html={tagline}
             />
           )
@@ -41,16 +43,17 @@ const {
         {
           title && (
             <h1
-              class=" font-druk italic text-6xl md:text-8xl font-bold leading-tighter 
-              tracking-normal mb-4 dark:text-gray-200 intersect-once motion-safe:md:intersect:animate-fade 
-              motion-safe:md:opacity-0 intersect-quarter"
+              class="font-druk italic text-6xl md:text-8xl fontp;;opl69-bold leading-tighter 
+              tracking-normal mb-4 motion-safe:intersect:animate-fade 
+               motion-safe:opacity-0 intersect-quarter"
               set:html={title}
             />
           )
         }
 
         <!-- PARA & BUTTON -->
-      <div class=" max-w-3xl mx-auto lg:max-w-none">
+      <div class=" max-w-3xl mx-auto lg:max-w-none intersect-once motion-safe:intersect:animate-fade 
+              motion-safe:opacity-0">
           {
             subtitle && (
               <p
@@ -67,14 +70,14 @@ const {
             text='PEDI TU REMERA'
           />
    
-      </div>  
+    </div> 
 
         {content && <Fragment set:html={content} />}
 
       </div> 
 
       <!-- IMAGE -->
-      <div class="basis-8/12">
+      <div class="absolute inset-0 flex items-center justify-center opacity-20 -z-10 lg:relative lg:z-auto lg:opacity-100 lg:basis-8/12">
         {
           image && (
             <div class="relative m-auto intersect-once intersect-no-queue motion-safe:md:intersect:animate-fade motion-safe:md:opacity-0 intersect-quarter">
@@ -88,6 +91,7 @@ const {
                   loading="eager"
                   width={1200}
                   height={800}
+                  style="object-fit: contain; aspect-ratio: auto; height: auto; max-height: none;"
                   {...image}
                 />
               )}
