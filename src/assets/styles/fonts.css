@@ -1171,7 +1171,7 @@
   src: url("../fonts/heading_now/HeadingNowTrial-36BoldItalic.ttf") format("truetype");
   font-weight: 700;
   font-style: italic;
-  font-display: swap;
+  font-display: block;
 }
 
 @font-face {
