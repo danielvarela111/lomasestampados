@@ -223,6 +223,10 @@ export const astroAssetsOptimizer: ImagesOptimizer = async (
     return [];
   }
 
+  if (typeof image !== 'string') {
+    return [{ src: image.src, width: image.width }];
+  }
+
   return Promise.all(
     breakpoints.map(async (w: number) => {
       const result = await getImage({ src: image, width: w, inferSize: true, ...(format ? { format: format } : {}) });
