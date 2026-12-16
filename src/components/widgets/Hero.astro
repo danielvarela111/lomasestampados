@@ -20,14 +20,14 @@ const {
 
   <div class="md:hidden absolute inset-x-0 -top-28 h-28 " aria-hidden="true"></div>
   
-  <div class="relative max-w-7xl mx-auto px-4 sm:px-6">
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 overflow-hidden">
 
     <div class="pt-0 md:pt-24 pointer-events-none"></div>
       <div class="lg:py-0 lg:flex lg:items-center lg:gap-8">      
 
         <!-- LEFT TITLE AND PARA -->
-        <div class="basis-1/2 text-center lg:text-left pb-10 md:pb-16 mx-auto">
-          <h2 class="text-[#E50914] italic h-7 text-xs font-bold intersect-once motion-safe:intersect:animate-fade 
+        <div class="font-helvetica lg:basis-1/2 text-center lg:text-left pb-10 md:pb-16 mx-auto">
+          <h2 class="text-[#E50914] italic h-10 text-xs font-bold intersect-once motion-safe:intersect:animate-fade 
                 motion-safe:opacity-0" >LOS MEJORES PRECIOS DE ZONA SUR EN</h2>
           {
             tagline && (
@@ -51,16 +51,17 @@ const {
           }
 
           <!-- PARA & BUTTON -->
-        <div class=" max-w-3xl mx-auto lg:max-w-none intersect-once motion-safe:intersect:animate-fade 
+        <div class="max-w-3xl mx-auto lg:max-w-none intersect-once motion-safe:intersect:animate-fade 
                 motion-safe:opacity-0">
             {
               subtitle && (
                 <p
-                class="text-xl text-muted dark:text-[#101010a8] mb-6 
+                class="text-xl font-helvetica text-muted dark:text-[#101010a8] mb-6 
                 intersect-once motion-safe:md:intersect:animate-fade 
                 motion-safe:md:opacity-0 intersect-quarter"
                   set:html={subtitle}
                 />
+                
               )
             }
 
@@ -75,22 +76,19 @@ const {
         </div> 
 
         <!-- IMAGE -->
-        <div class="absolute inset-0 flex items-center justify-center opacity-20 -z-10 lg:relative lg:z-auto lg:opacity-100 lg:basis-8/12">
-          {
+        <div class="absolute inset-0 flex items-center justify-center opacity-20 -z-10 lg:relative lg:z-auto lg:opacity-100 lg:basis-1/2 lg:min-w-0 overflow-hidden lg:overflow-visible">          {
             image && (
-              <div class="relative m-auto intersect-once intersect-no-queue motion-safe:md:intersect:animate-fade motion-safe:md:opacity-0 intersect-quarter">
+              <div class="relative m-auto max-w-full intersect-once intersect-no-queue motion-safe:md:intersect:animate-fade motion-safe:md:opacity-0 intersect-quarter">
                 {typeof image === 'string' ? (
                   <Fragment set:html={image} />
                 ) : (
                   <Image
-                    class="mx-auto rounded-md w-full h-auto object-contain"
-                    widths={[400, 768, 2024, 3040]}
-                    sizes="(max-width: 767px) 400px, (max-width: 1023px) 768px, (max-width: 2039px) 1024px, 2040px"
-                    loading="eager"
-                    width={1200}
-                    height={800}
-                    style="object-fit: contain; aspect-ratio: auto; height: auto; max-height: none;"
                     {...image}
+                    class="mx-auto rounded-md block w-full max-w-full h-auto object-contain"
+                    widths={[400, 768, 1024, 1600, 2040]}
+                    sizes="(max-width: 767px) calc(100vw - 2rem), (max-width: 1023px) calc(100vw - 3rem), (max-width: 1279px) 66vw, 800px"
+                    loading="eager"
+                    style="max-width: 100%; height: auto;"
                   />
                 )}
               </div>
